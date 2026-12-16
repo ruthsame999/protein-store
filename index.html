@@ -155,39 +155,12 @@
       display: grid;
       overflow: hidden;
       place-items: center;
-      border: 1px solid rgb(255 255 255 / 55%);
-      border-radius: 14px;
-      background: #e8edf4;
-      box-shadow: 0 24px 70px rgb(0 0 0 / 22%);
-      transition: transform .3s ease, box-shadow .3s ease;
     }
-    .photo-wrap:hover { transform: translateY(-4px); box-shadow: 0 30px 80px rgb(0 0 0 / 30%); }
     .product-photo {
       position: relative;
       width: 90%;
       height: 430px;
       object-fit: contain;
-      filter: contrast(1.08) saturate(1.08) drop-shadow(0 12px 12px rgb(16 36 65 / 14%));
-    }
-    .photo-tag {
-      position: absolute;
-      right: 20px;
-      bottom: 20px;
-      padding: 10px 13px;
-      border-radius: 999px;
-      background: var(--lime);
-      font-size: 9px;
-      font-weight: 800;
-      letter-spacing: .11em;
-      text-transform: uppercase;
-    }
-    .photo-index {
-      position: absolute;
-      top: 20px;
-      left: 21px;
-      color: #586477;
-      font-size: 10px;
-      letter-spacing: .12em;
     }
 
     .ticker {
@@ -387,12 +360,10 @@
         </div>
       </div>
       <div class="photo-wrap">
-        <span class="photo-index">FORM FUEL / 001</span>
         <picture>
           <source srcset="protein-shake.avif" type="image/avif">
           <img class="product-photo" src="protein-shake.jpg" alt="Ensure High Protein Nutrition Shake six-pack">
         </picture>
-        <span class="photo-tag">Ensure · 6-pack</span>
       </div>
     </section>
 
