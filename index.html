@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091426">
+  <meta name="description" content="Shop the Ensure High Protein Nutrition Shake 6-pack for GH₵360 or a single bottle for GH₵60.">
+  <title>Ensure High Protein Shake — Form Fuel</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #0cfd48d8;
+      --muted: #bac6d8;
+      --paper: #685b9b;
+      --white: #fffefa;
+      --lime: #09f81d;
+      --line: rgba(9, 101, 248, 0.726);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #102441 0%, #091426 43%, #03070e 100%);
+      background-attachment: fixed;
+      color: #f3f6fb;
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      isolation: isolate;
+    }
+    body::before {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      background: url("protein-shake.avif") center 48% / min(74vw, 800px) auto no-repeat;
+      content: "";
+      opacity: .09;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse at center, #000 18%, transparent 76%);
+    }
+    button, a { font: inherit; }
+    a { color: inherit; text-decoration: none; }
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid #f82905;
+      outline-offset: 4px;
+    }
+    .wrap { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
+
+    .topline {
+      padding: 10px 20px;
+      background: #030813;
+      color: #f8f8f2;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    header {
+      height: 94px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; }
+    .brand-logo {
+      display: block;
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: #fff;
+      object-fit: cover;
+      box-shadow: 0 2px 12px rgb(0 0 0 / 18%);
+    }
+    .brand-name { font-size: 14px; font-weight: 800; letter-spacing: .035em; }
+    .nav { display: flex; align-items: center; gap: 34px; }
+    .nav a { font-size: 12px; font-weight: 600; transition: color .2s; }
+    .nav a:hover { color: var(--lime); }
+    .order-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      background: var(--lime);
+      color: #111827;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+    }
+    .order-link:hover { background: #c7e95e; transform: translateY(-1px); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1.03fr;
+      align-items: center;
+      gap: clamp(35px, 7vw, 100px);
+      padding-block: 62px 86px;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 24px;
+      color: #d7f36a;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 23px; height: 1px; background: currentColor; content: ""; }
+    h1 {
+      max-width: 520px;
+      margin: 0;
+      font-size: clamp(48px, 6.3vw, 84px);
+      font-weight: 600;
+      letter-spacing: -.075em;
+      line-height: .99;
+    }
+    h1 em {
+      color: #d7f36a;
+      font-family: var(--serif);
+      font-weight: 400;
+      letter-spacing: -.07em;
+    }
+    .intro {
+      max-width: 390px;
+      margin: 23px 0 27px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 22px; }
+    .price { font-size: 32px; font-weight: 750; letter-spacing: -.06em; }
+    .price-note { color: var(--muted); font-size: 11px; }
+    .actions { display: flex; align-items: center; gap: 17px; }
+    .buy {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 0 22px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--lime);
+      color: #111827;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
+    }
+    .buy:hover { background: #c7e95e; transform: translateY(-2px); }
+    .buy .button-price { color: #40521c; }
+    .quiet-note { color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .photo-wrap {
+      position: relative;
+      min-height: 500px;
+      display: grid;
+      overflow: hidden;
+      place-items: center;
+      border: 1px solid rgb(255 255 255 / 55%);
+      border-radius: 14px;
+      background: #e8edf4;
+      box-shadow: 0 24px 70px rgb(0 0 0 / 22%);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .photo-wrap:hover { transform: translateY(-4px); box-shadow: 0 30px 80px rgb(0 0 0 / 30%); }
+    .photo-wrap::before {
+      position: absolute;
+      width: 68%;
+      aspect-ratio: 1;
+      border: 1px solid rgb(32 35 28 / 12%);
+      border-radius: 50%;
+      content: "";
+    }
+    .product-photo {
+      position: relative;
+      width: 90%;
+      height: 430px;
+      object-fit: contain;
+      filter: contrast(1.08) saturate(1.08) drop-shadow(0 12px 12px rgb(16 36 65 / 14%));
+    }
+    .photo-tag {
+      position: absolute;
+      right: 20px;
+      bottom: 20px;
+      padding: 10px 13px;
+      border-radius: 999px;
+      background: var(--lime);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    .photo-index {
+      position: absolute;
+      top: 20px;
+      left: 21px;
+      color: #586477;
+      font-size: 10px;
+      letter-spacing: .12em;
+    }
+
+    .ticker {
+      overflow: hidden;
+      padding: 19px 0;
+      background: var(--lime);
+      color: #18220b;
+    }
+    .ticker-inner {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      align-items: center;
+      white-space: nowrap;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .ticker-inner span + span { border-left: 1px solid rgb(24 34 11 / 22%); }
+
+    .details {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 90px;
+      padding-block: 94px 100px;
+    }
+    .details h2 {
+      max-width: 370px;
+      margin: 0;
+      font-size: clamp(34px, 4vw, 49px);
+      font-weight: 600;
+      letter-spacing: -.065em;
+      line-height: 1.08;
+    }
+    .details h2 em { font-family: var(--serif); font-weight: 400; }
+    .details-copy > p {
+      max-width: 490px;
+      margin: 0 0 27px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+    .feature-list { border-top: 1px solid var(--line); }
+    .feature {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .feature span:last-child { color: #bac6d8; font-size: 10px; font-weight: 400; }
+    footer { padding-block: 24px; border-top: 1px solid var(--line); }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 10px;
+    }
+    .order-dialog {
+      width: min(460px, calc(100% - 32px));
+      max-height: min(90vh, 760px);
+      overflow-y: auto;
+      margin: auto;
+      padding: clamp(22px, 5vw, 34px);
+      border: 1px solid rgb(196 211 235 / 22%);
+      border-radius: 16px;
+      background: linear-gradient(145deg, #102441, #070d18 72%);
+      color: #f3f6fb;
+      box-shadow: 0 28px 90px rgb(0 0 0 / 55%);
+    }
+    .order-dialog::backdrop { background: rgb(1 5 12 / 78%); backdrop-filter: blur(5px); }
+    .order-dialog-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+    .order-dialog h2 { margin: 0; font-size: 29px; letter-spacing: -.055em; }
+    .order-dialog-intro { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .order-close {
+      display: grid;
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .order-form { display: grid; gap: 15px; margin-top: 24px; }
+    .order-field { display: grid; gap: 7px; color: #e8edf5; font-size: 11px; font-weight: 650; }
+    .order-field[hidden] { display: none; }
+    .order-field input, .order-field textarea, .order-field select {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 13px 14px;
+      background: rgb(255 255 255 / 5%);
+      color: #f3f6fb;
+      font: 400 13px var(--sans);
+    }
+    .order-field input::placeholder, .order-field textarea::placeholder { color: #8998ae; }
+    .order-field select option { background: #0b1528; color: #f3f6fb; }
+    .order-field textarea { min-height: 78px; resize: vertical; }
+    .order-location { display: grid; gap: 9px; }
+    .location-button {
+      justify-self: start;
+      border: 1px solid rgb(215 243 106 / 50%);
+      border-radius: 999px;
+      padding: 9px 13px;
+      background: rgb(215 243 106 / 7%);
+      color: var(--lime);
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 650;
+    }
+    .location-button:disabled { cursor: wait; opacity: .7; }
+    .location-status { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .order-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: rgb(255 255 255 / 4%);
+      font-size: 12px;
+    }
+    .order-summary-total { color: var(--lime); font-size: 17px; font-weight: 750; }
+    .order-form .buy { width: 100%; min-height: 54px; }
+    .order-note { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; text-align: center; }
+    .order-field input:focus-visible, .order-field textarea:focus-visible, .order-field select:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 40px, 520px); }
+      .topline { font-size: 9px; }
+      header { height: 78px; }
+      .brand-logo { width: 62px; height: 62px; }
+      .nav { gap: 12px; }
+      .nav a { display: none; }
+      .order-link { padding: 10px 14px; }
+      .hero { grid-template-columns: 1fr; gap: 35px; padding-block: 47px 54px; }
+      h1 { max-width: 450px; font-size: clamp(55px, 13vw, 76px); }
+      .photo-wrap { min-height: 350px; }
+      .product-photo { width: 94%; height: 340px; }
+      .ticker-inner {
+        width: min(100% - 32px, 520px);
+        margin-inline: auto;
+        grid-template-columns: 1fr;
+        gap: 11px;
+        white-space: normal;
+        font-size: 9px;
+      }
+      .ticker-inner span + span { border: 0; }
+      .details { grid-template-columns: 1fr; gap: 25px; padding-block: 68px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline">A little more fuel for the work you put in</div>
+  <header class="wrap">
+    <a class="brand" href="#" aria-label="Form Fuel home">
+      <img class="brand-logo" src="ensure-plus-logo.png" alt="">
+      <span class="brand-name">FORM FUEL</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#details">Details</a>
+      <button class="order-link" type="button" data-open-order>Order now</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="product">
+      <div class="hero-copy">
+        <p class="eyebrow">Ensure · nutrition shake · 6-pack</p>
+        <h1>High Protein<br><em>Nutrition</em><br>Shake.</h1>
+        <p class="intro">Ensure High Protein Nutrition Shake. Choose a 6-pack for GH₵360 or a single bottle for GH₵60. The pack is labeled with 20g protein per serving.</p>
+        <div class="price-row">
+          <span class="price">GH₵360</span>
+          <span class="price-note">Per 6-pack</span>
+        </div>
+        <div class="actions">
+          <button class="buy" type="button" data-open-order>
+            Order now <span class="button-price">· from GH₵60</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+          <span class="quiet-note">Quick order<br>via WhatsApp.</span>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <span class="photo-index">FORM FUEL / 001</span>
+        <img class="product-photo" src="protein-shake.avif" alt="Ensure High Protein Nutrition Shake six-pack">
+        <span class="photo-tag">Ensure · 6-pack</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Product highlights">
+      <div class="ticker-inner" aria-hidden="true">
+        <span>6-pack</span><span>20g protein per serving</span><span>26 vitamins &amp; minerals</span>
+      </div>
+    </div>
+
+    <section class="details wrap" id="details">
+      <div>
+        <p class="eyebrow">Simple by design</p>
+        <h2>Fuel for the<br>days you <em>show up.</em></h2>
+      </div>
+      <div class="details-copy">
+        <p>Choose the format that works for you: a 6-pack for GH₵360 or a single bottle for GH₵60. The product label shows 20g protein per serving and 26 vitamins &amp; minerals.</p>
+        <div class="feature-list">
+          <div class="feature"><span>Ensure High Protein</span><span>Nutrition shake · 6-pack</span></div>
+          <div class="feature"><span>Product label</span><span>20g protein per serving</span></div>
+          <div class="feature"><span>6-pack</span><span>GH₵360</span></div>
+          <div class="feature"><span>Single bottle</span><span>GH₵60</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <a class="brand" href="#"><img class="brand-logo" src="ensure-plus-logo.png" alt=""><span class="brand-name">FORM FUEL</span></a>
+      <span>Show up. Sip. Repeat.</span>
+    </div>
+  </footer>
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+    <div class="order-dialog-header">
+      <div>
+        <h2 id="order-title">Place your order</h2>
+        <p class="order-dialog-intro">Choose a 6-pack for GH₵360 or a single bottle for GH₵60.</p>
+      </div>
+      <button class="order-close" type="button" aria-label="Close order form">×</button>
+    </div>
+    <form class="order-form" id="order-form">
+      <label class="order-field" for="order-name">
+        Your name
+        <input id="order-name" name="name" autocomplete="name" placeholder="Name for the order" required>
+      </label>
+      <label class="order-field" for="order-unit">
+        Choose pack or bottle
+        <select id="order-unit" name="unit">
+          <option value="pack">6-pack · GH₵360</option>
+          <option value="bottle">Single bottle · GH₵60</option>
+        </select>
+      </label>
+      <label class="order-field" for="order-quantity">
+        <span id="order-quantity-prompt">Number of 6-packs</span>
+        <select id="order-quantity" name="quantity" required>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="more">More than 10</option>
+        </select>
+      </label>
+      <label class="order-field" id="custom-quantity-field" for="custom-quantity" hidden>
+        Enter quantity (11 or more)
+        <input id="custom-quantity" name="customQuantity" type="number" min="11" step="1" value="11" inputmode="numeric" disabled>
+      </label>
+      <div class="order-location">
+        <label class="order-field" for="order-address">
+          Delivery area or address
+          <textarea id="order-address" name="address" autocomplete="street-address" placeholder="Town, area, street, or nearby landmark" required></textarea>
+        </label>
+        <button class="location-button" id="use-location" type="button">Use my current location</button>
+        <p class="location-status" id="location-status" role="status">Optional: allow location access to add a map link, or enter your address above.</p>
+      </div>
+      <div class="order-summary">
+        <span><span id="order-quantity-label">1 6-pack</span> · <span id="order-unit-price">GH₵360</span> each</span>
+        <span class="order-summary-total">Total: <span id="order-total">GH₵360</span></span>
+      </div>
+      <button class="buy" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
+      <p class="order-note">WhatsApp opens with your order details. Tap Send there to confirm your order.</p>
+    </form>
+  </dialog>
+  <script>
+    const orderDialog = document.querySelector("#order-dialog");
+    const orderForm = document.querySelector("#order-form");
+    const unitSelect = document.querySelector("#order-unit");
+    const quantityInput = document.querySelector("#order-quantity");
+    const customQuantityField = document.querySelector("#custom-quantity-field");
+    const customQuantityInput = document.querySelector("#custom-quantity");
+    const quantityPrompt = document.querySelector("#order-quantity-prompt");
+    const quantityLabel = document.querySelector("#order-quantity-label");
+    const unitPriceLabel = document.querySelector("#order-unit-price");
+    const totalLabel = document.querySelector("#order-total");
+    const addressInput = document.querySelector("#order-address");
+    const locationButton = document.querySelector("#use-location");
+    const locationStatus = document.querySelector("#location-status");
+    const unitPrices = { pack: 360, bottle: 60 };
+    const unitLabels = {
+      pack: { singular: "6-pack", plural: "6-packs" },
+      bottle: { singular: "bottle", plural: "bottles" }
+    };
+    const formatGhanaCedis = (amount) => `GH₵${new Intl.NumberFormat("en-GH", { maximumFractionDigits: 0 }).format(amount)}`;
+    const shopWhatsappNumber = "233542097528";
+
+    document.querySelectorAll("[data-open-order]").forEach((button) => {
+      button.addEventListener("click", () => orderDialog.showModal());
+    });
+
+    document.querySelector(".order-close").addEventListener("click", () => orderDialog.close());
+
+    const updateOrderSummary = () => {
+      const unit = unitSelect.value;
+      const needsCustomQuantity = quantityInput.value === "more";
+      customQuantityField.hidden = !needsCustomQuantity;
+      customQuantityInput.disabled = !needsCustomQuantity;
+      customQuantityInput.required = needsCustomQuantity;
+      const quantity = needsCustomQuantity ? Number(customQuantityInput.value) : Number(quantityInput.value);
+      const labels = unitLabels[unit];
+      const unitPrice = unitPrices[unit];
+      quantityPrompt.textContent = `Number of ${labels.plural}`;
+      unitPriceLabel.textContent = formatGhanaCedis(unitPrice);
+
+      if (!Number.isInteger(quantity) || quantity < (needsCustomQuantity ? 11 : 1)) {
+        quantityLabel.textContent = "Choose quantity";
+        totalLabel.textContent = "—";
+      } else {
+        quantityLabel.textContent = `${quantity} ${quantity === 1 ? labels.singular : labels.plural}`;
+        totalLabel.textContent = formatGhanaCedis(quantity * unitPrice);
+      }
+    };
+
+    quantityInput.addEventListener("change", updateOrderSummary);
+    customQuantityInput.addEventListener("input", updateOrderSummary);
+    unitSelect.addEventListener("change", updateOrderSummary);
+
+    locationButton.addEventListener("click", () => {
+      if (!navigator.geolocation) {
+        locationStatus.textContent = "Location isn't available in this browser. Enter your delivery address above.";
+        return;
+      }
+
+      locationButton.disabled = true;
+      locationStatus.textContent = "Finding your location…";
+      navigator.geolocation.getCurrentPosition(
+        ({ coords }) => {
+          const mapLink = `https://www.google.com/maps?q=${coords.latitude.toFixed(6)},${coords.longitude.toFixed(6)}`;
+          const addressLines = addressInput.value
+            .split("\n")
+            .filter((line) => !line.startsWith("https://www.google.com/maps?q="));
+          addressInput.value = [...addressLines, mapLink].filter(Boolean).join("\n");
+          locationStatus.textContent = "Location added. Add an area or landmark above if helpful.";
+          locationButton.disabled = false;
+        },
+        (error) => {
+          const messages = {
+            1: "Location access was denied. Enter your delivery address above instead.",
+            2: "Your location couldn't be found. Try again or enter your address above.",
+            3: "Location request timed out. Try again or enter your address above."
+          };
+          locationStatus.textContent = messages[error.code] || "Couldn't get your location. Enter your address above.";
+          locationButton.disabled = false;
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 }
+      );
+    });
+
+    orderForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!orderForm.reportValidity()) return;
+
+      const formData = new FormData(orderForm);
+      const unit = String(formData.get("unit"));
+      const selectedQuantity = String(formData.get("quantity"));
+      const quantity = selectedQuantity === "more"
+        ? Number(formData.get("customQuantity"))
+        : Number(selectedQuantity);
+      const unitPrice = unitPrices[unit];
+      const unitLabel = unitLabels[unit].singular;
+      const message = [
+        "Hello, I would like to place an order:",
+        `Ensure High Protein Nutrition Shake (${unitLabel})`,
+        `Quantity: ${quantity} ${quantity === 1 ? unitLabel : unitLabels[unit].plural}`,
+        `Price per ${unitLabel}: ${formatGhanaCedis(unitPrice)}`,
+        `Total: ${formatGhanaCedis(quantity * unitPrice)}`,
+        `Name: ${String(formData.get("name")).trim()}`,
+        `Delivery area/address: ${String(formData.get("address")).trim()}`
+      ].join("\n");
+      const whatsappUrl = `https://wa.me/${shopWhatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
